@@ -1,0 +1,5 @@
+finding_id,rule_id,finding_severity,asset,event_id,service,event_type,event_severity,decision
+F-901,D5,medium,LAB-01,EVENT-9501,Repair,login,high,review
+F-902,D5,medium,LAB-01,EVENT-9502,Repair,login,high,review
+F-903,D5,medium,LAB-01,EVENT-9503,Repair,login,high,review
+F-904,D2,high,LAB-01,EVENT-9504,Repair,configuration_change,high,allow

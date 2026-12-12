@@ -1,0 +1,12 @@
+$ retest_check.py --plan validation/test-output/T01/remediation_plan.csv --post-fix input/practice-data.csv --out-dir validation/test-output/T10
+exit code: 0
+--- stdout ---
+Post-fix log: input/practice-data.csv  rows read: 24  valid: 24  rejected: 0
+  R-01 D2: OPEN (remaining: EVENT-0022)
+  R-02 D4: OPEN (remaining: EVENT-0004)
+  R-03 D5: OPEN (remaining: EVENT-0008; EVENT-0012; EVENT-0013; EVENT-0014; EVENT-0017; EVENT-0020)
+  R-04 D1: OPEN (remaining: EVENT-0001; EVENT-0024)
+  R-05 D3: OPEN (remaining: EVENT-0007)
+Closed: 0  Open: 5  Not retested: 0
+Wrote validation/test-output/T10/retest_results.csv
+--- stderr ---

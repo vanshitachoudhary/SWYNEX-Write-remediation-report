@@ -1,0 +1,4 @@
+order,asset_id,findings,risk_score,remediation_ids
+1,LAB-02,5,12,R-01; R-02; R-03; R-04
+2,LAB-01,3,6,R-03; R-04
+3,LAB-03,3,6,R-03; R-05

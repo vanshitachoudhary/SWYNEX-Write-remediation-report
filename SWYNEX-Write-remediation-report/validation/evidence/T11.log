@@ -1,0 +1,13 @@
+$ retest_check.py --plan validation/test-output/T01/remediation_plan.csv --post-fix validation/test-inputs/T11_empty_post_fix.csv --out-dir validation/test-output/T11
+exit code: 0
+--- stdout ---
+Post-fix log: validation/test-inputs/T11_empty_post_fix.csv  rows read: 0  valid: 0  rejected: 0
+  R-01 D2: NOT RETESTED (remaining: none)
+  R-02 D4: NOT RETESTED (remaining: none)
+  R-03 D5: NOT RETESTED (remaining: none)
+  R-04 D1: NOT RETESTED (remaining: none)
+  R-05 D3: NOT RETESTED (remaining: none)
+Closed: 0  Open: 0  Not retested: 5
+WARNING: no valid post-fix records; nothing reported as CLOSED.
+Wrote validation/test-output/T11/retest_results.csv
+--- stderr ---

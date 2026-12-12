@@ -1,0 +1,10 @@
+$ build_remediation.py --out-dir validation/test-output/T05 --findings validation/test-inputs/T05_priority.csv
+exit code: 0
+--- stdout ---
+Findings: validation/test-inputs/T05_priority.csv  rows read: 4
+Valid findings: 4  Rejected: 0  Remediation actions: 2  Retest rows: 4
+  R-01 P1 D2 weight=3 assets=LAB-01
+  R-02 P2 D5 weight=6 assets=LAB-01
+Asset order: ['LAB-01']
+Wrote outputs to validation/test-output/T05
+--- stderr ---

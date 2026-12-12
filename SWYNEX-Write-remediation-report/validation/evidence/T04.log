@@ -1,0 +1,11 @@
+$ build_remediation.py --out-dir validation/test-output/T04 --findings validation/test-inputs/T04_crosscheck.csv --practice-data input/practice-data.csv
+exit code: 0
+--- stdout ---
+Findings: validation/test-inputs/T04_crosscheck.csv  rows read: 3
+Valid findings: 1  Rejected: 2  Remediation actions: 1  Retest rows: 1
+  R-01 P1 D2 weight=3 assets=LAB-02
+Asset order: ['LAB-02']
+  REJECTED line 3 (F-902): event_id not found in practice data
+  REJECTED line 4 (F-903): asset does not match practice data for this event
+Wrote outputs to validation/test-output/T04
+--- stderr ---

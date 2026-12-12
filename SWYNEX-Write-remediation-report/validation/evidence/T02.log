@@ -1,0 +1,9 @@
+$ build_remediation.py --out-dir validation/test-output/T02 --findings validation/test-inputs/T02_empty_findings.csv
+exit code: 0
+--- stdout ---
+Findings: validation/test-inputs/T02_empty_findings.csv  rows read: 0
+Valid findings: 0  Rejected: 0  Remediation actions: 0  Retest rows: 0
+Asset order: []
+WARNING: no valid findings; outputs are header-only.
+Wrote outputs to validation/test-output/T02
+--- stderr ---

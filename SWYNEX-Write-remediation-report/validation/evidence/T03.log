@@ -1,0 +1,10 @@
+$ build_remediation.py --out-dir validation/test-output/T03 --findings validation/test-inputs/T03_invalid_severity.csv
+exit code: 0
+--- stdout ---
+Findings: validation/test-inputs/T03_invalid_severity.csv  rows read: 2
+Valid findings: 1  Rejected: 1  Remediation actions: 1  Retest rows: 1
+  R-01 P1 D2 weight=3 assets=LAB-02
+Asset order: ['LAB-02']
+  REJECTED line 3 (F-902): finding_severity not in {low, medium, high}
+Wrote outputs to validation/test-output/T03
+--- stderr ---

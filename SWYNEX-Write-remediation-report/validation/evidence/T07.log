@@ -1,0 +1,5 @@
+$ build_remediation.py --out-dir validation/test-output/T07 --findings validation/test-inputs/T07_missing_column.csv
+exit code: 2
+--- stdout ---
+ERROR: findings file missing required column(s): event_id
+--- stderr ---

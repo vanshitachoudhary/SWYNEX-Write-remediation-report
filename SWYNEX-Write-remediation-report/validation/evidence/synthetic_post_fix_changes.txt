@@ -1,0 +1,6 @@
+SYNTHETIC post-fix example: copy of practice-data.csv with these decisions changed to simulate fixes (not real results):
+EVENT-0001: decision allow -> deny
+EVENT-0004: decision allow -> deny
+EVENT-0022: decision allow -> deny
+EVENT-0024: decision allow -> deny
+Left unchanged on purpose: D5 events (still in review) and EVENT-0007 (D3).

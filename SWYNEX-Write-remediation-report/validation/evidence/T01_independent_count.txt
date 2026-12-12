@@ -1,0 +1,10 @@
+# independent check (awk, not the Python scripts) of expected priorities
+# columns: tier, risk weight, rule, finding count  (P1 = has a high-severity finding); then asset weights
+ASSET LAB-02 12
+ASSET LAB-01 6
+ASSET LAB-03 6
+P1 3 D2 1
+P1 3 D4 1
+P2 12 D5 6
+P2 4 D1 2
+P2 2 D3 1

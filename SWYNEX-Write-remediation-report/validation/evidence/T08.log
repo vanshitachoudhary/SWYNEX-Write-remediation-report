@@ -1,0 +1,13 @@
+$ build_remediation.py --out-dir validation/test-output/T08 --findings input/does_not_exist.csv --practice-data input/practice-data.csv
+exit code: 0
+--- stdout ---
+Findings: baseline findings file not found; reconstructed from supplied practice data
+Valid findings: 11  Rejected: 0  Remediation actions: 5  Retest rows: 11
+  R-01 P1 D2 weight=3 assets=LAB-02
+  R-02 P1 D4 weight=3 assets=LAB-02
+  R-03 P2 D5 weight=12 assets=LAB-01; LAB-02; LAB-03
+  R-04 P2 D1 weight=4 assets=LAB-01; LAB-02
+  R-05 P2 D3 weight=2 assets=LAB-03
+Asset order: ['LAB-02', 'LAB-01', 'LAB-03']
+Wrote outputs to validation/test-output/T08
+--- stderr ---

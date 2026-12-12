@@ -1,0 +1,6 @@
+remediation_id,priority,rule_id,status,remaining_events,previously_affected_events,evidence_note
+R-01,P1,D2,CLOSED,none,EVENT-0022,no events match rule D2 in the post-fix log
+R-02,P1,D4,CLOSED,none,EVENT-0004,no events match rule D4 in the post-fix log
+R-03,P2,D5,OPEN,EVENT-0008; EVENT-0012; EVENT-0013; EVENT-0014; EVENT-0017; EVENT-0020,EVENT-0008; EVENT-0012; EVENT-0013; EVENT-0014; EVENT-0017; EVENT-0020,6 event(s) still match rule D5
+R-04,P2,D1,CLOSED,none,EVENT-0001; EVENT-0024,no events match rule D1 in the post-fix log
+R-05,P2,D3,OPEN,EVENT-0007,EVENT-0007,1 event(s) still match rule D3

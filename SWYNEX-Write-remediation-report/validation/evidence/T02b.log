@@ -1,0 +1,10 @@
+$ build_remediation.py --out-dir validation/test-output/T02b --findings validation/test-inputs/T02b_blank_asset.csv
+exit code: 0
+--- stdout ---
+Findings: validation/test-inputs/T02b_blank_asset.csv  rows read: 2
+Valid findings: 1  Rejected: 1  Remediation actions: 1  Retest rows: 1
+  R-01 P1 D2 weight=3 assets=LAB-02
+Asset order: ['LAB-02']
+  REJECTED line 3 (F-902): empty asset
+Wrote outputs to validation/test-output/T02b
+--- stderr ---
